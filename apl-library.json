@@ -1,0 +1,20 @@
+{
+  "name": "pyspellchecker",
+  "package": "pyspellchecker",
+  "version": "1.0.0",
+  "title": "مكتبة pyspellchecker — مكتبة spellchecker للغة APL للغة APL",
+  "description": "مكتبة spellchecker للغة APL. كلمات عربية للغة APL تلف حزمة spellchecker.",
+  "entry": "pyspellchecker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyspellchecker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyspellchecker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyspellchecker"
+}
